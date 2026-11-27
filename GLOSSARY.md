@@ -142,6 +142,7 @@
 | standby (スタンバイ) | 스탠바이 | gate (ゲート) | 게이트 |
 | draw (ドロー) | 드로우 | treasure (宝) | 트레저 |
 | salvage (컴백) | 살베지 | discovery | 디스커버리 |
+| recovery (リカバリー) | 리커버리 | | |
 
 ---
 
